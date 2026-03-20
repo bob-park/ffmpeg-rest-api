@@ -1,0 +1,13 @@
+services:
+  api:
+    image: ghcr.io/bob-park/ffmpeg-api
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - .env
+    build:
+      dockerfile: ./Dockerfile
+      x-bake:
+        platforms:
+          - linux/amd64
+          - linux/arm64

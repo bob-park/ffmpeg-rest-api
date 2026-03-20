@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "bkend"
+  ],
+  "enableAllProjectMcpServers": true
+}
